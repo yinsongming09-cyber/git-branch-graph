@@ -1,0 +1,49 @@
+<div id="git-graph-root" lang="zh-CN">
+  <div class="gv-head">
+    <h3></h3>
+    <span class="text-small text-muted"></span>
+  </div>
+  <div class="gv-paper">
+    <svg class="gv-graph" role="img" aria-label="Git 分支提交关系" aria-describedby="git-graph-root-desc"></svg>
+  </div>
+  <div class="gv-key text-small" aria-hidden="true">
+    <span><svg width="16" height="16"><circle cx="8" cy="8" r="6.4" fill="none" stroke="currentColor" opacity=".46"/><circle cx="8" cy="8" r="3.1" fill="currentColor"/></svg>提交</span>
+    <span><svg width="16" height="16"><circle cx="8" cy="8" r="6.4" fill="none" stroke="currentColor" opacity=".46"/><path d="M8 3.6 12.4 8 8 12.4 3.6 8Z" fill="currentColor"/></svg>合并</span>
+    <span><svg width="21" height="16"><path d="M0 8H7M14 8H21M6 12L10 4M11 12L15 4" stroke="currentColor" stroke-width="1.5"/></svg>省略历史</span>
+    <span class="gv-order">旧 → 新</span>
+  </div>
+  <div class="sr-only" id="git-graph-root-desc"></div>
+</div>
+<style>
+#git-graph-root { overflow-wrap:anywhere;
+  --paper:color-mix(in srgb, var(--yellow) 4%, var(--card));
+  --grid:color-mix(in srgb,var(--foreground) 8%,transparent);
+  --soft:color-mix(in srgb,var(--foreground) 76%,var(--paper));
+  --dev:color-mix(in srgb,var(--viz-series-6) 67%, var(--viz-series-1));
+  --report:color-mix(in srgb,var(--viz-series-2) 67%,var(--viz-series-5));
+  --pure:color-mix(in srgb,var(--viz-series-4) 68%, var(--red));
+  --main:var(--viz-series-5);
+  --screen:color-mix(in srgb,var(--viz-series-1) 75%,var(--viz-series-5));
+  --check:color-mix(in srgb,var(--viz-series-3) 80%,var(--viz-series-6));
+  --rubric:color-mix(in srgb,var(--viz-series-2) 46%,var(--viz-series-3));
+  min-width:0;
+}
+#git-graph-root .gv-head {overflow-wrap:anywhere;display:flex;flex-wrap:wrap;gap:3px 16px;align-items:baseline;padding:3px 88px 12px 0;min-height:49px;box-sizing:border-box}
+#git-graph-root .gv-paper {background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:21px 21px;background-position:6px 7px;border-radius:8px}
+#git-graph-root .gv-graph {display:block;width:100%;height:auto;font-family:var(--font-sans)}
+#git-graph-root .gv-key {color:var(--soft);display:flex;align-items:center;flex-wrap:wrap;gap:8px 17px;padding:10px 2px 2px}
+#git-graph-root .gv-key span {display:inline-flex;align-items:center;gap:5px}
+#git-graph-root .gv-order {margin-inline-start:auto}
+#git-graph-root .gv-rail {fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#git-graph-root .gv-name {fill:currentColor;font-weight:650;}
+#git-graph-root .gv-detail {fill:var(--soft);font-size:12px;font-weight:400}
+#git-graph-root .gv-hash {font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+#git-graph-root .gv-point:hover .gv-ring {stroke-opacity:1;stroke-width:2.3}
+</style>
+<script>
+(() => {
+  const root=document.getElementById('git-graph-root');
+  const data=/*SNAPSHOT*/;
+  /*RENDER*/
+})();
+</script>

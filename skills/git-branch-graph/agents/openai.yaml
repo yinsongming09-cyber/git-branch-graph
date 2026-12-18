@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git 分支关系图"
+  short_description: "用彩色轨道图展示 Git 本地与远端分支、合并路径及未合入提交"
+  default_prompt: "用 $git-branch-graph 展示当前仓库的远端分支关系，并标出哪些提交还没有合入 dev。"
